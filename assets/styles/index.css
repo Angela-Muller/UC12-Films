@@ -2,6 +2,20 @@
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+    font-family: 'Gelasio';
+}
+
+@font-face {
+    font-family: "Coolvetica";
+    src: url(../fonts/CoolveticaRg.otf);
+}
+
+
+.gelasio-font {
+  font-family: "Gelasio", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
 }
 
 body{
@@ -9,8 +23,8 @@ body{
 }
 
 header img{
-    height: 7.5%;
-    width: 7.5%;
+    height: 100%;
+    width: 100px;
 }
 
 header a{
@@ -28,7 +42,6 @@ header{
     align-items: center;
     background-color: black;
     justify-content: space-between;
-    margin: 15px;
 }
 
 .site-main {
@@ -70,7 +83,19 @@ header{
     font-size: 20px;
     
 }
-button img {
-    height: 7.5%;
-    width: 7.5%;
+.site-main1 button img {
+    height: 15%;
+    width: 15%;
+}
+
+.site-main1 button {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: center;
+    width: 150px;
+}
+
+h1 {
+    font-family: 'Coolvetica';
 }
